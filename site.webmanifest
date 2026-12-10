@@ -1,11 +1,11 @@
 {
   "name": "Lattex",
   "short_name": "Lattex",
-  "description": "Native LaTeX & mathematical writing environment for iPhone, iPhone Duo, and iPad.",
+  "description": "A quiet paper for real LaTeX.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#faf8f5",
-  "theme_color": "#b84533",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }

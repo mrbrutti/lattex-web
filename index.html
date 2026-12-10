@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lattex — Native LaTeX &amp; Math Editor for iPhone, iPhone Duo, and iPad</title>
-  <meta name="description" content="Lattex is a quiet, native LaTeX writing environment designed to feel like working paper—not a crowded code editor. Write equations, booktabs tables, figures, and interactive plots with real TeX underneath.">
+  <title>Lattex — A quiet paper for real LaTeX</title>
+  <meta name="description" content="Lattex is a minimalist native LaTeX writing environment with an on-device TeX engine, 53 official publisher templates, live equations, theorems, TikZ/PGFPlots, and Liquid Glass surfaces for iPhone Duo, iPad, and iPhone.">
   <link rel="canonical" href="https://lattex.app/">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lattex">
-  <meta property="og:title" content="Lattex — Working paper, not a code editor.">
-  <meta property="og:description" content="Native LaTeX &amp; mathematical writing crafted for iPhone, iPhone Duo, and iPad. Live equations, inline booktabs tables, interactive plots, and full offline privacy.">
+  <meta property="og:title" content="Lattex — A quiet paper for real LaTeX.">
+  <meta property="og:description" content="Native math, on-device TeX compilation, 53 publisher kits, and Marginalia minimalism for iPhone Duo, iPad, and iPhone.">
   <meta property="og:url" content="https://lattex.app/">
   <meta property="og:image" content="https://lattex.app/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Lattex — Native LaTeX &amp; Math Editor">
-  <meta name="twitter:description" content="Write prose, equations, tables, and interactive data plots on clean working paper—with real LaTeX source always one tap away.">
+  <meta name="twitter:title" content="Lattex — A quiet paper for real LaTeX.">
+  <meta name="twitter:description" content="Write mathematics, theorems, diagrams, and proofs on continuous native paper—with full source and an on-device TeX engine one tap away.">
   <meta name="twitter:image" content="https://lattex.app/og.jpg">
   <script>
     try {
@@ -30,27 +30,29 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
+  <!-- Floating Liquid Glass Masthead -->
   <header class="masthead">
-    <div class="wrap masthead__inner">
+    <div class="masthead__bar glass">
       <a class="brand" href="/" aria-label="Lattex home">
-        <img class="brand__icon" src="/icon-192.png" width="34" height="34" alt="">
+        <img class="brand__icon" src="/icon-192.png" width="28" height="28" alt="">
         <span class="brand__name">lattex</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#source">LaTeX Source</a>
-        <a href="#devices">Devices</a>
+        <a href="#workspace">Paper</a>
+        <a href="#instrument">Instrument</a>
+        <a href="#devices">Continuity</a>
+        <a href="#templates">Templates</a>
         <a href="/support">Support</a>
         <a href="/privacy">Privacy</a>
       </nav>
       <div class="masthead__actions">
         <a class="btn btn--primary btn--sm" href="https://apps.apple.com/app/lattex/id6835721201">App Store</a>
         <button type="button" class="theme-toggle" data-appearance-toggle aria-label="Toggle light and dark appearance">
-          <svg class="icon-sun" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
             <circle cx="10" cy="10" r="3.4"></circle>
             <path d="M10 2.2v2M10 15.8v2M2.2 10h2M15.8 10h2M4.5 4.5l1.4 1.4M14.1 14.1l1.4 1.4M4.5 15.5l1.4-1.4M14.1 5.9l1.4-1.4"></path>
           </svg>
-          <svg class="icon-moon" width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
             <path d="M15.6 12.3A6.4 6.4 0 0 1 7.7 4.4a6.4 6.4 0 1 0 7.9 7.9z"></path>
           </svg>
         </button>
@@ -58,229 +60,506 @@
     </div>
   </header>
 
+  <!-- Live Marginalia Spine (Desktop) -->
+  <aside class="spine" aria-label="Page contents">
+    <button class="spine__item is-active" type="button" data-major="true" data-target="#top" aria-label="Jump to Opening">
+      <span class="spine__tick"></span>
+      <span class="spine__label glass"><b>00</b>Lattex</span>
+    </button>
+    <button class="spine__item" type="button" data-major="true" data-target="#workspace" aria-label="Jump to Paper">
+      <span class="spine__tick"></span>
+      <span class="spine__label glass"><b>01</b>Write · Source · Proof</span>
+    </button>
+    <button class="spine__item" type="button" data-major="true" data-target="#instrument" aria-label="Jump to Instrument">
+      <span class="spine__tick"></span>
+      <span class="spine__label glass"><b>02</b>Scientific Instrument</span>
+    </button>
+    <button class="spine__item" type="button" data-major="true" data-target="#devices" aria-label="Jump to Continuity">
+      <span class="spine__tick"></span>
+      <span class="spine__label glass"><b>03</b>Duo &amp; iPad Continuity</span>
+    </button>
+    <button class="spine__item" type="button" data-major="true" data-target="#templates" aria-label="Jump to Templates">
+      <span class="spine__tick"></span>
+      <span class="spine__label glass"><b>04</b>53 Publisher Kits</span>
+    </button>
+    <button class="spine__item" type="button" data-major="false" data-target="#capabilities" aria-label="Jump to Capabilities">
+      <span class="spine__tick"></span>
+      <span class="spine__label glass"><b>05</b>Capabilities</span>
+    </button>
+  </aside>
+
   <main id="main">
-    <section class="hero">
+    <!-- 00 · Opening Editorial Hero -->
+    <section class="hero" id="top">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__img hero__img--light" src="/assets/hero-latte-light.jpg" width="2200" height="1238" alt="">
+        <img class="hero__img hero__img--dark" src="/assets/hero-latte-dark.jpg" width="2200" height="1238" alt="">
+        <canvas class="hero__caustics" id="hero-caustics"></canvas>
+        <div class="hero__veil"></div>
+      </div>
+
       <div class="wrap">
-        <span class="eyebrow">Native LaTeX for iPhone, iPhone Duo &amp; iPad</span>
-        <h1 class="hero__title">Working paper,<br>not a code editor.</h1>
-        <p class="hero__lead">
-          Write continuous prose, structured headings, visual mathematics, booktabs tables, figures, and interactive data plots on a quiet native page—with real LaTeX source always one tap away.
+        <div class="hero__content">
+          <p class="source-line" aria-hidden="true">
+            <span class="sl-cmd">\begin</span><span class="sl-brace">{</span><span class="sl-env">lattex</span><span class="sl-brace">}</span>
+          </p>
+          <h1 class="hero__title">A quiet paper<br>for real LaTeX.</h1>
+          <p class="hero__lead">
+            Write mathematics, theorems, diagrams, and proofs on continuous native paper—with full source and an on-device TeX engine one tap away. Designed for iPhone Duo, iPad, and iPhone.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://apps.apple.com/app/lattex/id6835721201">
+              <svg width="15" height="18" viewBox="0 0 16 19" fill="currentColor" aria-hidden="true">
+                <path d="M13.17 9.98c-.02-1.97 1.61-2.92 1.68-2.96-.92-1.34-2.34-1.52-2.85-1.54-1.2-.12-2.36.71-2.97.71-.62 0-1.56-.69-2.57-.67-1.32.02-2.54.77-3.22 1.96-1.38 2.39-.35 5.93.98 7.87.66.95 1.44 2.02 2.46 1.98.99-.04 1.37-.64 2.57-.64 1.19 0 1.54.64 2.58.62 1.07-.02 1.74-.96 2.39-1.92.76-1.1 1.07-2.17 1.09-2.23-.02-.01-2.12-.81-2.14-3.18zM11.18 4.18c.54-.66.91-1.57.81-2.48-.78.03-1.74.52-2.3 1.18-.5.58-.94 1.51-.82 2.4.88.07 1.77-.44 2.31-1.1z"/>
+              </svg>
+              Download on the App Store
+            </a>
+            <a class="btn btn--quiet" href="#workspace">Try the live page</a>
+          </div>
+          <p class="hero__meta">On-device TeX engine &middot; 53 publisher kits &middot; Local Files &middot; Zero tracking</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · Living Build 86 Manuscript (Write · Source · Proof) -->
+    <section class="section" id="workspace">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <p class="source-line source-line--lg" aria-hidden="true">
+            <span class="sl-cmd">\begin</span><span class="sl-brace">{</span><span class="sl-env">paper</span><span class="sl-brace">}</span>
+          </p>
+          <h2 class="section__title">One paper. Three views under glass.</h2>
+          <p class="section__lead">
+            Move seamlessly between <strong>Write</strong>, <strong>Source</strong>, and <strong>Proof</strong> without losing your passage. The mark shows only where you are; everything else stays quiet ink on paper.
+          </p>
+        </div>
+
+        <div class="paper-stage" data-reveal>
+          <div class="paper-stage__toolbar">
+            <div class="mode-pill glass" role="tablist" aria-label="Manuscript view mode" data-mode-pill data-index="0">
+              <span class="mode-pill__lens" aria-hidden="true"></span>
+              <button class="mode-pill__btn" type="button" role="tab" aria-selected="true" data-mode-btn="write">Write</button>
+              <button class="mode-pill__btn" type="button" role="tab" aria-selected="false" data-mode-btn="source">Source</button>
+              <button class="mode-pill__btn" type="button" role="tab" aria-selected="false" data-mode-btn="proof">Proof</button>
+            </div>
+
+            <div class="paper-stage__status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-stage-status>Continuous paper · Latin Modern</span>
+              <button class="replay-btn" type="button" id="replay-opening">Replay opening</button>
+            </div>
+          </div>
+
+          <div class="manuscript-shell">
+            <!-- Authentic OpeningSourceView keystroke animation -->
+            <div class="opening-overlay" id="opening-overlay" aria-hidden="true">
+              <div class="opening-overlay__file">minimal-surfaces.tex</div>
+              <div class="opening-overlay__lines" id="opening-lines"></div>
+              <div class="opening-overlay__phase" id="opening-phase">Reading the manuscript…</div>
+            </div>
+
+            <!-- View 1: WRITE -->
+            <div class="manuscript-view" data-mode-view="write" role="tabpanel">
+              <div class="paper-grid">
+                <div class="mini-spine" aria-hidden="true">
+                  <span class="major"></span>
+                  <span></span>
+                  <span class="active"></span>
+                  <span></span>
+                  <span class="major"></span>
+                  <span></span>
+                </div>
+
+                <div class="paper-doc">
+                  <h3 class="paper-doc__title">Minimal Surfaces and Equilibrium</h3>
+                  <p class="paper-doc__author">Variational formulations in axisymmetric domains</p>
+
+                  <h4 class="paper-doc__section"><span>2.1</span>Variational Formulation</h4>
+                  <p class="paper-doc__p">
+                    Consider a smooth surface of revolution generated by a radial profile <em>r</em>(<em>z</em>) spanning two coaxial boundaries. Total area is stationary whenever the first variation vanishes across every compact perturbation.
+                  </p>
+
+                  <div class="paper-doc__theorem">
+                    <strong>Theorem 2.1</strong> (<em>Euler&ndash;Lagrange</em>). <em>Every smooth minimal surface of revolution connecting coaxial rings satisfies the stationary area functional below; tap any term to inspect its live TeX token.</em>
+                  </div>
+
+                  <div class="math-block is-selected" id="interactive-math">
+                    <div class="math-expr" id="math-expr" aria-live="polite">
+                      <button type="button" class="math-slot" data-tok="A = 2\pi"><i>A</i> = 2&pi;</button>
+                      <button type="button" class="math-slot" data-tok="\int_{-h}^{h}">
+                        <span class="math-int">
+                          <span class="math-int__sym">&int;</span>
+                          <span class="math-int__limits"><span><i>h</i></span><span>&minus;<i>h</i></span></span>
+                        </span>
+                      </button>
+                      <button type="button" class="math-slot" data-tok="r(z)"><i>r</i>(<i>z</i>)</button>
+                      <button type="button" class="math-slot is-active" data-tok="\sqrt{1 + r'(z)^2}\,dz">&radic;<span style="border-top:1px solid currentColor;padding-top:1px">1 + <i>r</i>&prime;(<i>z</i>)<sup>2</sup></span>&thinsp;<i>dz</i></button>
+                    </div>
+                    <span class="math-num">(2.1)</span>
+                  </div>
+
+                  <!-- Contextual Liquid Glass Math Bar -->
+                  <div class="math-glass-bar glass">
+                    <span>Token: <strong id="math-tex-token" style="color:var(--mark);font-weight:400;">\sqrt{1 + r'(z)^2}\,dz</strong></span>
+                    <div class="math-glass-bar__chips" role="group" aria-label="Switch equation expression">
+                      <button type="button" class="math-chip is-active" data-math-preset="catenoid">Area</button>
+                      <button type="button" class="math-chip" data-math-preset="euler">Euler&ndash;Lagrange</button>
+                      <button type="button" class="math-chip" data-math-preset="solution">Catenoid</button>
+                    </div>
+                  </div>
+
+                  <div class="paper-doc__qed">
+                    <span><em>Proof.</em> Applying Beltrami&rsquo;s identity yields <em>r</em>(<em>z</em>) = <em>c</em> cosh(<em>z</em>/<em>c</em>) directly.</span>
+                    <span aria-label="End of proof">&#9633;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- View 2: SOURCE -->
+            <div class="manuscript-view" data-mode-view="source" role="tabpanel" hidden>
+              <div class="source-code" aria-label="LaTeX source view">
+                <div class="source-code__row"><span class="source-code__ln">1</span><span><span class="tok-cmd">\documentclass</span><span class="tok-brace">[</span>11pt,a4paper<span class="tok-brace">]{</span>article<span class="tok-brace">}</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">2</span><span><span class="tok-cmd">\usepackage</span><span class="tok-brace">{</span>amsmath,amsthm,booktabs,pgfplots<span class="tok-brace">}</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">3</span><span><span class="tok-cmd">\title</span><span class="tok-brace">{</span>Minimal Surfaces and Equilibrium<span class="tok-brace">}</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">4</span><span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">5</span><span><span class="tok-cmd">\begin</span><span class="tok-brace">{</span><span class="tok-env">document</span><span class="tok-brace">}</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">6</span><span><span class="tok-cmd">\section</span><span class="tok-brace">{</span>Variational Formulation<span class="tok-brace">}</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">7</span><span><span class="tok-cmd">\begin</span><span class="tok-brace">{</span><span class="tok-env">theorem</span><span class="tok-brace">}[</span>Euler--Lagrange<span class="tok-brace">]</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">8</span><span>  Every smooth minimal surface of revolution satisfies</span></div>
+                <div class="source-code__row is-active"><span class="source-code__ln">9</span><span>  <span class="tok-cmd">\begin</span><span class="tok-brace">{</span><span class="tok-env">equation</span><span class="tok-brace">}</span> <span class="tok-math">A = 2\pi \int_{-h}^{h} r(z)\sqrt{1 + r'(z)^2}\,dz</span> <span class="tok-cmd">\end</span><span class="tok-brace">{</span><span class="tok-env">equation</span><span class="tok-brace">}</span><span class="opening-caret"></span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">10</span><span><span class="tok-cmd">\end</span><span class="tok-brace">{</span><span class="tok-env">theorem</span><span class="tok-brace">}</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">11</span><span><span class="tok-comment">% Custom macros and preambles remain verbatim.</span></span></div>
+                <div class="source-code__row"><span class="source-code__ln">12</span><span><span class="tok-cmd">\end</span><span class="tok-brace">{</span><span class="tok-env">document</span><span class="tok-brace">}</span></span></div>
+              </div>
+            </div>
+
+            <!-- View 3: PROOF -->
+            <div class="manuscript-view proof-canvas" data-mode-view="proof" role="tabpanel" hidden>
+              <article class="proof-sheet" aria-label="Compiled PDF proof preview">
+                <div class="proof-sheet__running">
+                  <span>Minimal Surfaces and Equilibrium</span>
+                  <span>Page 1</span>
+                </div>
+                <h3 class="proof-sheet__h1">Minimal Surfaces and Equilibrium</h3>
+                <p class="proof-sheet__by">Section 9 Research Monograph &middot; Compiled locally</p>
+                <div class="proof-sheet__cols">
+                  <div>
+                    <p style="margin:0 0 8px;"><strong>2.1 Variational Formulation.</strong> Let <em>r</em>(<em>z</em>) denote a positive smooth profile spanning coaxial circular frames at <em>z</em> = &plusmn;<em>h</em>.</p>
+                    <p style="margin:0;"><strong>Theorem 2.1.</strong> <em>Stationary surface area implies zero mean curvature across every interior point of the revolution.</em></p>
+                  </div>
+                  <div>
+                    <div class="proof-sheet__eq">
+                      <span><em>A</em> = 2&pi;&thinsp;&int; <em>r</em>(<em>z</em>)&radic;(1+<em>r</em>&prime;&sup2;)&thinsp;<em>dz</em></span>
+                      <span style="color:#666;">(2.1)</span>
+                    </div>
+                    <p style="margin:0;"><em>Proof.</em> Since the integrand is independent of <em>z</em>, Beltrami&rsquo;s identity reduces directly to <em>r</em>(<em>z</em>) = <em>c</em> cosh(<em>z</em>/<em>c</em>). &hfill;&#9633;</p>
+                  </div>
+                </div>
+              </article>
+
+              <div class="proof-badge glass">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>On-device TeXEngine &middot; PDF Proof ready &middot; A4</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="source-line source-line--end" aria-hidden="true">
+            <span class="sl-cmd">\end</span><span class="sl-brace">{</span><span class="sl-env-muted">paper</span><span class="sl-brace">}</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Interactive Scientific Instrument & Optical Glass Craft -->
+    <section class="section section--paper-deep" id="instrument">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <p class="source-line source-line--lg" aria-hidden="true">
+            <span class="sl-cmd">\begin</span><span class="sl-brace">{</span><span class="sl-env">instrument</span><span class="sl-brace">}</span>
+          </p>
+          <h2 class="section__title">Plots, tables, and diagrams—edited in place.</h2>
+          <p class="section__lead">
+            Inspect coordinates, tune PGFPlots formulas, edit booktabs tables, or compose commutative diagrams directly inside your manuscript. Drag across the curve or adjust the parameters below.
+          </p>
+        </div>
+
+        <div class="instrument-grid" data-reveal>
+          <div class="plot-card">
+            <div class="plot-card__top">
+              <span class="plot-card__label">Figure 1. Damped harmonic oscillation</span>
+              <span class="plot-card__formula" id="plot-formula">\addplot { exp(-0.34*x) * cos(3.6*x) }</span>
+            </div>
+
+            <div class="plot-canvas-wrap">
+              <canvas id="plot-canvas" aria-label="Interactive damped harmonic oscillation plot"></canvas>
+              <div class="plot-loupe glass" id="plot-loupe" aria-live="polite"></div>
+            </div>
+
+            <div class="plot-controls">
+              <label class="slider-field">
+                <span class="slider-field__row">
+                  <span>Damping &zeta;</span>
+                  <output id="out-zeta">0.34</output>
+                </span>
+                <input id="slider-zeta" type="range" min="0.08" max="0.95" step="0.02" value="0.34">
+              </label>
+
+              <label class="slider-field">
+                <span class="slider-field__row">
+                  <span>Frequency &omega;</span>
+                  <output id="out-omega">3.6 rad/s</output>
+                </span>
+                <input id="slider-omega" type="range" min="1.6" max="6.4" step="0.1" value="3.6">
+              </label>
+            </div>
+          </div>
+
+          <div class="craft-aside">
+            <figure class="macro-frame" style="margin:0;">
+              <img src="/assets/glass-paper-macro.jpg" width="1600" height="1200" loading="lazy" alt="Bevelled optical glass resting on cotton paper, refracting warm golden morning light into a curly-brace fern caustic">
+            </figure>
+
+            <p class="craft-note">
+              <strong>Marginalia &amp; iOS 27 Liquid Glass.</strong> Controls appear only when you select an equation, table, or plot—resting on translucent glass that steps aside the moment you start typing.
+            </p>
+          </div>
+        </div>
+
+        <p class="source-line source-line--end" aria-hidden="true">
+          <span class="sl-cmd">\end</span><span class="sl-brace">{</span><span class="sl-env-muted">instrument</span><span class="sl-brace">}</span>
         </p>
-        <div class="hero__cta">
+      </div>
+    </section>
+
+    <!-- 03 · Hardware Continuity: iPhone Duo Poses, iPad Multi-Window & Pencil -->
+    <section class="section" id="devices">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <p class="source-line source-line--lg" aria-hidden="true">
+            <span class="sl-cmd">\begin</span><span class="sl-brace">{</span><span class="sl-env">continuity</span><span class="sl-brace">}</span>
+          </p>
+          <h2 class="section__title">Fluid across every fold and window.</h2>
+          <p class="section__lead">
+            Start on iPhone Duo&rsquo;s 5.4&Prime; outer display, unfold to a 7.6&Prime; working page, open a side-by-side reference PDF, or work across multi-window iPad with Apple Pencil and full keyboard shortcuts.
+          </p>
+        </div>
+
+        <div class="continuity-grid" data-reveal>
+          <div>
+            <div class="pose-tabs" role="tablist" aria-label="Device posture">
+              <button class="pose-tab" type="button" role="tab" aria-selected="false" data-pose-btn="folded">Folded &middot; 5.4&Prime;</button>
+              <button class="pose-tab" type="button" role="tab" aria-selected="true" data-pose-btn="open">Unfolded &middot; 7.6&Prime;</button>
+              <button class="pose-tab" type="button" role="tab" aria-selected="false" data-pose-btn="companion">Duo + Reference</button>
+              <button class="pose-tab" type="button" role="tab" aria-selected="false" data-pose-btn="ipad">iPad Multi-Window</button>
+            </div>
+
+            <div class="pose-stage">
+              <div class="duo-device" id="duo-device" data-pose="open">
+                <div class="duo-screen">
+                  <div class="duo-hinge" aria-hidden="true"></div>
+                  <div class="duo-pane-main">
+                    <span class="duo-pane-main__tag">\begin{paper}</span>
+                    <h3 class="duo-pane-main__h">Minimal Surfaces</h3>
+                    <p class="duo-pane-main__p">Total area is stationary whenever the first variation vanishes.</p>
+                    <div class="duo-pane-main__eq">A = 2&pi; &int; r(z)&radic;(1 + r&prime;&sup2;) dz</div>
+                  </div>
+                  <div class="duo-pane-ref" aria-hidden="true">
+                    <span class="duo-pane-ref__title">Reference PDF</span>
+                    <div class="duo-pane-ref__sheet">
+                      <strong>Theorem 2.1</strong><br>
+                      Meeks &amp; P&eacute;rez (2011). Classical theory of minimal surfaces, p. 42.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="pose-caption" id="pose-caption">
+                7.6&Prime; Unfolded Inner Display — Continuous working paper with Marginalia spine and Liquid Glass pill. Your exact caret stays locked across the fold.
+              </p>
+            </div>
+          </div>
+
+          <figure class="studio-photo" style="margin:0;">
+            <img src="/assets/duo-minimal-studio.jpg" width="2000" height="1125" loading="lazy" alt="Unfolded titanium iPhone Duo resting on travertine stone beside a white stylus, displaying Minimal Surfaces in Latin Modern serif">
+          </figure>
+        </div>
+
+        <p class="source-line source-line--end" aria-hidden="true">
+          <span class="sl-cmd">\end</span><span class="sl-brace">{</span><span class="sl-env-muted">continuity</span><span class="sl-brace">}</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 · 53 Official Publisher Templates & Capabilities (Dot-Leader Index) -->
+    <section class="section section--paper-deep" id="templates">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <p class="source-line source-line--lg" aria-hidden="true">
+            <span class="sl-cmd">\begin</span><span class="sl-brace">{</span><span class="sl-env">templates</span><span class="sl-brace">}</span>
+          </p>
+          <h2 class="section__title">53 official publisher kits, built right in.</h2>
+          <p class="section__lead">
+            Start from verified journal, conference, thesis, and monograph templates—previewed as real typeset PDF pages before you create a single file.
+          </p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter publisher templates" data-reveal>
+          <button class="filter-pill" type="button" aria-pressed="true" data-tpl-filter="all">All featured</button>
+          <button class="filter-pill" type="button" aria-pressed="false" data-tpl-filter="journals">Journals</button>
+          <button class="filter-pill" type="button" aria-pressed="false" data-tpl-filter="conferences">Conferences</button>
+          <button class="filter-pill" type="button" aria-pressed="false" data-tpl-filter="books">Books &amp; Theses</button>
+        </div>
+
+        <div class="template-layout" data-reveal>
+          <ul class="leader-list">
+            <li class="leader-row is-active" tabindex="0" data-tpl-row data-tpl-group="conferences" data-tpl-cat="Conference · ML" data-tpl-title="NeurIPS Proceedings" data-tpl-class="\usepackage{neurips}" data-tpl-cols="1" data-tpl-note="Single-column camera-ready layout with theorem counters, author checklist, and BibTeX references.">
+              <span class="leader-row__title">NeurIPS</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">neurips &middot; Conference</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="conferences" data-tpl-cat="Conference · ML" data-tpl-title="ICML / ICLR / CVPR / ACL" data-tpl-class="\documentclass{icml}" data-tpl-cols="2" data-tpl-note="Two-column proceedings geometry with wide floats, algorithms, and subfigure numbering.">
+              <span class="leader-row__title">ICML, ICLR, CVPR &amp; ACL</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">Two-column &middot; ML &amp; Vision</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="journals" data-tpl-cat="Journal · Life Sciences" data-tpl-title="Nature &amp; Science" data-tpl-class="\documentclass{sn-jnl}" data-tpl-cols="2" data-tpl-note="Compact editorial front matter, structured abstract, extended data figures, and numbered citations.">
+              <span class="leader-row__title">Nature &amp; Science</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">sn-jnl &middot; Journal</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="journals" data-tpl-cat="Journal · Engineering" data-tpl-title="IEEE Transactions" data-tpl-class="\documentclass[journal]{IEEEtran}" data-tpl-cols="2" data-tpl-note="Classic IEEE two-column specification with biography blocks, subequations, and signal processing kits.">
+              <span class="leader-row__title">IEEE Transactions</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">IEEEtran &middot; Engineering</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="conferences" data-tpl-cat="Conference · Computing" data-tpl-title="ACM SIGGRAPH, CHI &amp; SIGMOD" data-tpl-class="\documentclass[sigconf]{acmart}" data-tpl-cols="2" data-tpl-note="Official acmart class with teaser figures, CCS concepts, and native bibliography formatting.">
+              <span class="leader-row__title">ACM SIGGRAPH, CHI &amp; SIGMOD</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">acmart &middot; Computing</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="journals" data-tpl-cat="Journal · Physics &amp; Astro" data-tpl-title="APS, AMS, MNRAS &amp; AAS" data-tpl-class="\documentclass{revtex4-2}" data-tpl-cols="2" data-tpl-note="Native MNRAS bylines, AMS theorem environments, and physical constants &amp; equations.">
+              <span class="leader-row__title">APS, AMS, MNRAS &amp; AAS</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">revtex / mnras &middot; Physics</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="journals" data-tpl-cat="Journal · Medicine" data-tpl-title="NEJM, The Lancet, BMJ &amp; JAMA" data-tpl-class="\documentclass{article}" data-tpl-cols="1" data-tpl-note="Clinical trial protocols (CONSORT, PRISMA, CARE) with clean booktabs demographic tables.">
+              <span class="leader-row__title">NEJM, The Lancet, BMJ &amp; JAMA</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">Clinical &middot; Medicine</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="journals" data-tpl-cat="Journal · Open Access" data-tpl-title="Elsevier, Springer LNCS &amp; PLOS" data-tpl-class="\documentclass{llncs}" data-tpl-cols="1" data-tpl-note="Publisher front matter, ORCID icons, footnotes, and multi-author affiliations rendered natively.">
+              <span class="leader-row__title">Elsevier, Springer LNCS &amp; PLOS</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">elsarticle / llncs &middot; Journal</span>
+            </li>
+            <li class="leader-row" tabindex="0" data-tpl-row data-tpl-group="books" data-tpl-cat="Long-form · Monograph" data-tpl-title="Book Manuscript, Thesis &amp; Slides" data-tpl-class="\documentclass{book}" data-tpl-cols="1" data-tpl-note="Multi-file chapters via \include, chaptered equation counters, appendices, and Beamer slides.">
+              <span class="leader-row__title">Book Manuscript, Thesis &amp; Lecture Slides</span>
+              <span class="leader-row__dots" aria-hidden="true"></span>
+              <span class="leader-row__meta">book / beamer &middot; Long-form</span>
+            </li>
+          </ul>
+
+          <aside class="template-preview" aria-live="polite">
+            <div class="template-preview__paper">
+              <span class="tp-kicker" id="tp-kicker">Conference &middot; ML</span>
+              <span class="tp-title" id="tp-title">NeurIPS Proceedings</span>
+              <div class="tp-cols tp-cols--single" id="tp-cols">
+                <div class="tp-lines">
+                  <span></span><span></span><span></span>
+                  <span class="eq"></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="tp-lines">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="template-preview__class" id="tp-class">\usepackage{neurips}</div>
+            <p class="template-preview__note" id="tp-note">Single-column camera-ready layout with theorem counters, author checklist, and BibTeX references.</p>
+          </aside>
+        </div>
+
+        <p class="source-line source-line--end" aria-hidden="true">
+          <span class="sl-cmd">\end</span><span class="sl-brace">{</span><span class="sl-env-muted">templates</span><span class="sl-brace">}</span>
+        </p>
+
+        <!-- Capabilities Dot-Leader Specification -->
+        <div id="capabilities" style="margin-top:clamp(64px,8vw,108px);" data-reveal>
+          <p class="source-line source-line--lg" aria-hidden="true">
+            <span class="sl-cmd">\begin</span><span class="sl-brace">{</span><span class="sl-env">capabilities</span><span class="sl-brace">}</span>
+          </p>
+
+          <div class="cap-list">
+            <div class="cap-row">
+              <span class="cap-row__name">On-device TeX engine</span>
+              <span class="cap-row__dots" aria-hidden="true"></span>
+              <span class="cap-row__desc">Real PDF proofs, background builds &amp; ready notifications</span>
+            </div>
+            <div class="cap-row">
+              <span class="cap-row__name">TeX Live package store</span>
+              <span class="cap-row__dots" aria-hidden="true"></span>
+              <span class="cap-row__desc">Built-in core plus on-demand installs from TeX Live</span>
+            </div>
+            <div class="cap-row">
+              <span class="cap-row__name">Math, theorems &amp; algorithms</span>
+              <span class="cap-row__dots" aria-hidden="true"></span>
+              <span class="cap-row__desc">Display equations, proofs, pseudocode &amp; commutative diagrams</span>
+            </div>
+            <div class="cap-row">
+              <span class="cap-row__name">Multi-file LaTeX projects</span>
+              <span class="cap-row__dots" aria-hidden="true"></span>
+              <span class="cap-row__desc">\input / \include parts, BibTeX citations &amp; cross-references</span>
+            </div>
+            <div class="cap-row">
+              <span class="cap-row__name">Apple ecosystem</span>
+              <span class="cap-row__dots" aria-hidden="true"></span>
+              <span class="cap-row__desc">iPhone Duo poses, iPad multi-window, Apple Pencil &amp; Shortcuts</span>
+            </div>
+            <div class="cap-row">
+              <span class="cap-row__name">Private by architecture</span>
+              <span class="cap-row__dots" aria-hidden="true"></span>
+              <span class="cap-row__desc">Local Files storage, zero accounts, zero analytics or telemetry</span>
+            </div>
+          </div>
+
+          <p class="source-line source-line--end" aria-hidden="true">
+            <span class="sl-cmd">\end</span><span class="sl-brace">{</span><span class="sl-env-muted">capabilities</span><span class="sl-brace">}</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Folio -->
+    <section class="closing" data-reveal>
+      <div class="wrap">
+        <img class="closing__icon" src="/icon-512.png" width="82" height="82" loading="lazy" alt="Lattex latte glass app icon">
+        <h2 class="closing__title">Your papers, set in ink and kept on your device.</h2>
+        <p class="closing__sub">
+          Available for iPhone, iPhone Duo, and iPad. Zero cloud lock-in—every file stays standard LaTeX.
+        </p>
+        <div class="hero__actions" style="justify-content:center;">
           <a class="btn btn--primary" href="https://apps.apple.com/app/lattex/id6835721201">
-            <svg width="16" height="19" viewBox="0 0 16 19" fill="currentColor" aria-hidden="true">
+            <svg width="15" height="18" viewBox="0 0 16 19" fill="currentColor" aria-hidden="true">
               <path d="M13.17 9.98c-.02-1.97 1.61-2.92 1.68-2.96-.92-1.34-2.34-1.52-2.85-1.54-1.2-.12-2.36.71-2.97.71-.62 0-1.56-.69-2.57-.67-1.32.02-2.54.77-3.22 1.96-1.38 2.39-.35 5.93.98 7.87.66.95 1.44 2.02 2.46 1.98.99-.04 1.37-.64 2.57-.64 1.19 0 1.54.64 2.58.62 1.07-.02 1.74-.96 2.39-1.92.76-1.1 1.07-2.17 1.09-2.23-.02-.01-2.12-.81-2.14-3.18zM11.18 4.18c.54-.66.91-1.57.81-2.48-.78.03-1.74.52-2.3 1.18-.5.58-.94 1.51-.82 2.4.88.07 1.77-.44 2.31-1.1z"/>
             </svg>
             Download on the App Store
           </a>
-          <a class="btn btn--ghost" href="#devices">Explore Screenshots</a>
-        </div>
-        <p class="hero__meta">Completely offline &middot; Local Files storage &middot; Zero accounts or tracking</p>
-
-        <figure class="hero__figure">
-          <div class="hero__frame">
-            <img src="/assets/hero-duo.jpg" width="2000" height="857" alt="Researcher holding an open 7.6-inch iPhone Duo displaying Lattex with Outline navigation, Euler-Lagrange equations, and a catenoid wireframe figure">
-          </div>
-          <figcaption class="hero__caption">Minimal Surfaces and Equilibrium open on iPhone Duo with live Outline navigation and native typography.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section" id="features">
-      <div class="wrap">
-        <div class="section__head">
-          <span class="eyebrow">Visual Mathematics &amp; Scientific Objects</span>
-          <h2 class="section__title">Everything a paper needs, edited directly on the page.</h2>
-          <p class="section__lead">
-            Skip context-switching between syntax panels and preview panes. Lattex renders equations, tables, figures, and plots live as you write.
-          </p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="feature-card">
-            <span class="feature-card__num">01 &middot; Equations</span>
-            <h3>Edit math visually with real TeX underneath</h3>
-            <p>Tap into fractions, roots, integrals, superscripts, and subscripts directly inside typeset expressions—with native undo, Tab navigation, and floating Liquid Glass math controls.</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="feature-card__num">02 &middot; Booktabs Tables</span>
-            <h3>Tables that edit in real time</h3>
-            <p>Build clean, publication-style booktabs tables without wrestling ampersands and line breaks. Tap any cell to edit, and insert or remove rows and columns inline.</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="feature-card__num">03 &middot; Data Plots</span>
-            <h3>Interactive line &amp; scatter plots</h3>
-            <p>Plot measured data directly inside your manuscript. Switch between line and scatter styles, inspect individual coordinates with precision, and edit data values inline.</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="feature-card__num">04 &middot; Figures &amp; Structure</span>
-            <h3>Figures, abstracts, labels &amp; references</h3>
-            <p>Import figures from Files with live width resizing and numbered captions. Manage section numbering, cross-references, citations, bibliographies, and draft PDF preflight checks locally.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--espresso" id="source">
-      <div class="wrap">
-        <div class="section__head">
-          <span class="eyebrow">Source-Preserving LaTeX</span>
-          <h2 class="section__title">Clean LaTeX, always one tap away.</h2>
-          <p class="section__lead">
-            Every passage remains backed by real <code>.tex</code> source. Toggle syntax-highlighted LaTeX for a single equation or the entire manuscript—and unsupported custom macros or preambles are preserved verbatim without silent rewrites.
-          </p>
-        </div>
-
-        <div class="split">
-          <div class="photo-card">
-            <img src="/assets/search-plot.jpg" width="1600" height="1067" loading="lazy" alt="Inspecting an interactive damped harmonic oscillation data plot on an open iPhone Duo resting on a sunlit desk">
-          </div>
-
-          <div class="tex-card" aria-label="Example LaTeX source preserved by Lattex">
-            <div class="tex-card__bar">
-              <span>{} minimal-surfaces.tex</span>
-              <span>Verbatim source</span>
-            </div>
-            <pre class="tex-card__code"><code><span class="tok-cmd">\documentclass</span>[11pt,a4paper]{article}
-<span class="tok-cmd">\usepackage</span>{amsmath,graphicx,booktabs}
-<span class="tok-cmd">\title</span>{Minimal Surfaces and Equilibrium}
-
-<span class="tok-cmd">\section</span>{Variational Formulation}
-The radial profile <span class="tok-math">$r(z)$</span> satisfies <span class="tok-cmd">\emph</span>{minimal
-surface equilibrium} whenever total area is stationary:
-
-<span class="tok-math">\[ A = 2\pi \int_{-h}^{h} r(z)\sqrt{1 + r'(z)^2}\,dz \]</span>
-
-<span class="tok-cmd">\begin</span>{<span class="tok-env">figure</span>}[ht]
-  <span class="tok-cmd">\centering</span>
-  <span class="tok-cmd">\includegraphics</span>[width=0.80\linewidth]{catenoid.png}
-  <span class="tok-cmd">\caption</span>{Catenoid surface between coaxial boundaries.}
-<span class="tok-cmd">\end</span>{<span class="tok-env">figure</span>}</code></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--band" id="devices">
-      <div class="wrap">
-        <div class="section__head section__head--center">
-          <span class="eyebrow">Crafted for Apple Hardware</span>
-          <h2 class="section__title">One manuscript, fluent across every screen.</h2>
-          <p class="section__lead">
-            Browse your library on iPhone Duo's 5.4″ cover display, unfold to a generous 7.6″ writing canvas, or open a reference PDF side by side on iPad with full hardware keyboard shortcuts.
-          </p>
-
-          <div class="tabs" role="tablist" aria-label="Device screenshots">
-            <button class="tab" type="button" role="tab" aria-selected="true" data-device="duo">iPhone Duo</button>
-            <button class="tab" type="button" role="tab" aria-selected="false" data-device="ipad">iPad</button>
-            <button class="tab" type="button" role="tab" aria-selected="false" data-device="iphone">iPhone</button>
-          </div>
-        </div>
-
-        <div class="gallery-panel" role="tabpanel" data-panel="duo">
-          <div class="slide-strip">
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Hero screenshot">
-              <img src="/assets/01-duo-hero.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Working paper, not a code editor">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Visual Mathematics screenshot">
-              <img src="/assets/02-duo-equations.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Edit equations right on the page">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Inline Booktabs Tables screenshot">
-              <img src="/assets/03-duo-tables.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Tables that edit in real time">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Interactive Data Plots screenshot">
-              <img src="/assets/04-duo-plots.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Inspect data without leaving your paper">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Folded to Open continuity screenshot">
-              <img src="/assets/05-duo-continuity-source.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Fold to browse, open for clean LaTeX">
-            </button>
-          </div>
-        </div>
-
-        <div class="gallery-panel" role="tabpanel" data-panel="ipad" hidden>
-          <div class="slide-strip">
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Outline and Paper screenshot">
-              <img src="/assets/01-ipad-hero.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Working paper with Outline sidebar">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Visual Mathematics screenshot">
-              <img src="/assets/02-ipad-equations.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Edit equations right on the page">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Inline Booktabs screenshot">
-              <img src="/assets/03-ipad-tables.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Tables that edit in real time">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Interactive Data Plots screenshot">
-              <img src="/assets/04-ipad-plots.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Inspect data without leaving your paper">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Source View screenshot">
-              <img src="/assets/05-ipad-source.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Clean LaTeX always one tap away">
-            </button>
-          </div>
-        </div>
-
-        <div class="gallery-panel" role="tabpanel" data-panel="iphone" hidden>
-          <div class="slide-strip">
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Hero screenshot">
-              <img src="/assets/01-iphone-hero.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Working paper, not a code editor">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Equations screenshot">
-              <img src="/assets/02-iphone-equations.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Edit equations right on the page">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Data Plots screenshot">
-              <img src="/assets/03-iphone-plots.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Plot and inspect data live inline">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone LaTeX Source screenshot">
-              <img src="/assets/04-iphone-source.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Clean LaTeX always one tap away">
-            </button>
-            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Research Library screenshot">
-              <img src="/assets/05-iphone-library.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Your research library stored locally">
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="section__head">
-          <span class="eyebrow">Private &amp; Offline by Design</span>
-          <h2 class="section__title">Your manuscripts stay yours.</h2>
-        </div>
-
-        <div class="pillars">
-          <div class="pillar">
-            <h3>100% Local &amp; Offline</h3>
-            <p>Write on flights, in lecture halls, or in the lab without an internet connection. Documents live on your device and stay accessible in the Apple Files app.</p>
-          </div>
-          <div class="pillar">
-            <h3>Open, Portable Exports</h3>
-            <p>Run an export preflight check before sharing <code>.lattex</code> manuscripts, clean <code>.tex</code> source, self-contained project folders with assets, or native A4 and US Letter draft PDFs.</p>
-          </div>
-          <div class="pillar">
-            <h3>Zero Accounts, Zero Tracking</h3>
-            <p>No sign-in walls, no telemetry, no analytics SDKs, and no cloud lock-in. Read our plain-English <a href="/privacy">Privacy Policy</a>.</p>
-          </div>
+          <a class="btn btn--quiet" href="/privacy">Read Privacy Policy</a>
         </div>
       </div>
     </section>
   </main>
 
-  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
-    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close">&times;</button>
-    <img class="lightbox__img" src="" alt="">
-  </dialog>
-
   <footer class="footer">
     <div class="wrap footer__inner">
-      <nav class="footer__links" aria-label="Footer">
+      <div>&copy; Section 9 Labs LLC &middot; Lattex</div>
+      <div class="footer__links">
         <a href="/support">Support</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
-        <a href="mailto:contactus@section9labs.com">Contact</a>
-      </nav>
-      <p class="footer__legal">&copy; 2026 Section 9 Labs LLC. All rights reserved.</p>
+        <a href="mailto:contactus@section9labs.com">contactus@section9labs.com</a>
+      </div>
     </div>
   </footer>
 

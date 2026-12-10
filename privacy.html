@@ -3,11 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy &middot; Lattex</title>
-  <meta name="description" content="Lattex collects no personal data, includes no analytics or tracking, and stores all documents locally on your device.">
+  <title>Privacy Policy — Lattex</title>
+  <meta name="description" content="Lattex stores your LaTeX manuscripts locally on your device, compiles PDFs with an on-device TeX engine, and collects zero personal data, analytics, or telemetry.">
   <link rel="canonical" href="https://lattex.app/privacy">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:title" content="Privacy Policy — Lattex">
+  <meta property="og:description" content="Zero data collection. Your manuscripts stay on your device.">
+  <meta property="og:url" content="https://lattex.app/privacy">
+  <meta property="og:image" content="https://lattex.app/og.jpg">
   <script>
     try {
       const a = localStorage.getItem('lattex-appearance');
@@ -20,25 +24,27 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="masthead">
-    <div class="wrap masthead__inner">
+    <div class="masthead__bar glass">
       <a class="brand" href="/" aria-label="Lattex home">
-        <img class="brand__icon" src="/icon-192.png" width="34" height="34" alt="">
+        <img class="brand__icon" src="/icon-192.png" width="28" height="28" alt="">
         <span class="brand__name">lattex</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="/">Overview</a>
+        <a href="/#workspace">Paper</a>
+        <a href="/#instrument">Instrument</a>
+        <a href="/#devices">Continuity</a>
+        <a href="/#templates">Templates</a>
         <a href="/support">Support</a>
         <a href="/privacy" aria-current="page">Privacy</a>
-        <a href="/terms">Terms</a>
       </nav>
       <div class="masthead__actions">
         <a class="btn btn--primary btn--sm" href="https://apps.apple.com/app/lattex/id6835721201">App Store</a>
         <button type="button" class="theme-toggle" data-appearance-toggle aria-label="Toggle light and dark appearance">
-          <svg class="icon-sun" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
             <circle cx="10" cy="10" r="3.4"></circle>
             <path d="M10 2.2v2M10 15.8v2M2.2 10h2M15.8 10h2M4.5 4.5l1.4 1.4M14.1 14.1l1.4 1.4M4.5 15.5l1.4-1.4M14.1 5.9l1.4-1.4"></path>
           </svg>
-          <svg class="icon-moon" width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
             <path d="M15.6 12.3A6.4 6.4 0 0 1 7.7 4.4a6.4 6.4 0 1 0 7.9 7.9z"></path>
           </svg>
         </button>
@@ -46,76 +52,57 @@
     </div>
   </header>
 
-  <main id="main">
-    <article class="doc">
-      <div class="wrap">
-        <header class="doc__header">
-          <span class="eyebrow">Privacy Policy</span>
-          <h1>Private &amp; offline by design.</h1>
-          <p class="doc__meta">Effective December 10, 2026 &middot; Section 9 Labs LLC</p>
-        </header>
+  <main id="main" class="prose-page">
+    <div class="wrap prose-page__inner prose">
+      <p class="source-line source-line--lg" aria-hidden="true">
+        <span class="sl-cmd">\begin</span><span class="sl-brace">{</span><span class="sl-env">privacy</span><span class="sl-brace">}</span>
+      </p>
+      <h1 class="prose-page__title">Privacy Policy</h1>
+      <p class="prose-page__meta">Effective December 10, 2026 &middot; Section 9 Labs LLC</p>
 
-        <div class="doc__body">
-          <div class="callout">
-            <p><strong>The short version:</strong> Lattex does not collect, store, sell, or transmit your personal data or your documents. Everything you write stays on your device.</p>
-          </div>
-
-          <h2>1. No Data Collection</h2>
-          <p>
-            Lattex is built to operate completely offline. The app does not require an account, does not include third-party analytics, advertising, or crash-reporting SDKs, and does not send telemetry, usage metrics, or manuscript contents to Section 9 Labs LLC or any third party.
-          </p>
-
-          <h2>2. Your Documents &amp; Local Storage</h2>
-          <p>
-            Every manuscript, figure, bibliography, and exported file you create in Lattex is stored locally on your iPhone, iPhone Duo, or iPad and exposed through Apple&rsquo;s Files app. We never have access to your files.
-          </p>
-          <p>
-            If you choose to back up your device with iCloud Backup, sync files through a folder you manage in iCloud Drive, or share an exported <code>.lattex</code>, <code>.tex</code>, project folder, or PDF via the iOS Share Sheet, those transfers are initiated solely by you and governed by Apple&rsquo;s or your chosen destination&rsquo;s privacy policies.
-          </p>
-
-          <h2>3. Permissions</h2>
-          <p>
-            Lattex only accesses files or images that you explicitly pick through Apple&rsquo;s standard document and photo pickers (for example, when importing a figure or opening a reference PDF side by side).
-          </p>
-
-          <h2>4. Website Privacy (lattex.app)</h2>
-          <p>
-            This website (<code>lattex.app</code>) is a static site hosted on GitHub Pages. It does not set advertising cookies, run third-party tracking scripts, or collect personal profiles. The optional light/dark appearance toggle stores only your chosen theme in your browser&rsquo;s local storage. GitHub may process standard web server logs in accordance with the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
-          </p>
-
-          <h2>5. Support Communications</h2>
-          <p>
-            If you email us for support at <a href="mailto:contactus@section9labs.com">contactus@section9labs.com</a>, we use your email address and any details you voluntarily share solely to respond to your request and improve Lattex. We do not sell or share support correspondence with third parties.
-          </p>
-
-          <h2>6. Children&rsquo;s Privacy</h2>
-          <p>
-            Because Lattex does not collect personal information from anyone, it does not knowingly collect personal information from children under 13 (or the equivalent minimum age in your jurisdiction).
-          </p>
-
-          <h2>7. Changes to This Policy</h2>
-          <p>
-            If we ever update this Privacy Policy, we will post the revised version at <code>https://lattex.app/privacy</code> and update the effective date above.
-          </p>
-
-          <h2>8. Contact</h2>
-          <p>
-            Questions about privacy? Email Section 9 Labs LLC at <a href="mailto:contactus@section9labs.com">contactus@section9labs.com</a>.
-          </p>
-        </div>
+      <div class="callout">
+        <p><strong>The short version:</strong> Lattex does not collect, sell, share, or track your personal data or manuscripts. Your documents and PDF compilation stay completely on your device.</p>
       </div>
-    </article>
+
+      <h2>1. Zero Data Collection</h2>
+      <p>Lattex requires no account, sign-in, or cloud registration. Section 9 Labs LLC does not run analytics SDKs, advertising frameworks, crash telemetry brokers, or behavioral trackers inside Lattex or on <code>lattex.app</code>.</p>
+
+      <h2>2. On-Device Storage &amp; TeX Compilation</h2>
+      <p>Your <code>.tex</code> files, multi-file projects, figures, bibliographies, and compiled PDF proofs are stored locally on your device (or in any folder you explicitly pick in Apple&rsquo;s Files app, such as iCloud Drive, governed solely by your Apple account). All typesetting and PDF proof generation happen locally using the bundled on-device TeX engine—never on remote servers.</p>
+
+      <h2>3. Optional TeX Live Package Downloads</h2>
+      <p>Lattex includes a complete core TeX environment offline. If you choose to install an additional package from <strong>Settings &rarr; TeX packages</strong>, Lattex downloads only the requested package files directly from TeX Live mirrors when you explicitly tap <strong>Install</strong>. No manuscript content, document metadata, or user identifiers are sent.</p>
+
+      <h2>4. System Permissions</h2>
+      <ul>
+        <li><strong>Files &amp; Folders:</strong> Accessed strictly when you open, import, or export documents via Apple&rsquo;s standard document picker.</li>
+        <li><strong>Notifications (optional):</strong> Only requested if you enable &ldquo;Tell me when pages are ready&rdquo; in Settings to alert you when a background PDF proof finishes compiling on device.</li>
+      </ul>
+
+      <h2>5. Support Correspondence</h2>
+      <p>If you email <a href="mailto:contactus@section9labs.com">contactus@section9labs.com</a>, we use your message and email address solely to respond to your support request and never share them with third parties.</p>
+
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>Because Lattex collects no personal information from anyone, it does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+      <h2>7. Changes &amp; Contact</h2>
+      <p>If we ever update this policy, we will post the revised version at <code>https://lattex.app/privacy</code> with an updated effective date. Questions? Contact Section 9 Labs LLC at <a href="mailto:contactus@section9labs.com">contactus@section9labs.com</a>.</p>
+
+      <p class="source-line source-line--end" aria-hidden="true">
+        <span class="sl-cmd">\end</span><span class="sl-brace">{</span><span class="sl-env-muted">privacy</span><span class="sl-brace">}</span>
+      </p>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="wrap footer__inner">
-      <nav class="footer__links" aria-label="Footer">
+      <div>&copy; Section 9 Labs LLC &middot; Lattex</div>
+      <div class="footer__links">
+        <a href="/">Home</a>
         <a href="/support">Support</a>
-        <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
-        <a href="mailto:contactus@section9labs.com">Contact</a>
-      </nav>
-      <p class="footer__legal">&copy; 2026 Section 9 Labs LLC. All rights reserved.</p>
+        <a href="mailto:contactus@section9labs.com">contactus@section9labs.com</a>
+      </div>
     </div>
   </footer>
 
