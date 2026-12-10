@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lattex — Native LaTeX &amp; Math Editor for iPhone, iPhone Duo, and iPad</title>
+  <meta name="description" content="Lattex is a quiet, native LaTeX writing environment designed to feel like working paper—not a crowded code editor. Write equations, booktabs tables, figures, and interactive plots with real TeX underneath.">
+  <link rel="canonical" href="https://lattex.app/">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lattex">
+  <meta property="og:title" content="Lattex — Working paper, not a code editor.">
+  <meta property="og:description" content="Native LaTeX &amp; mathematical writing crafted for iPhone, iPhone Duo, and iPad. Live equations, inline booktabs tables, interactive plots, and full offline privacy.">
+  <meta property="og:url" content="https://lattex.app/">
+  <meta property="og:image" content="https://lattex.app/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lattex — Native LaTeX &amp; Math Editor">
+  <meta name="twitter:description" content="Write prose, equations, tables, and interactive data plots on clean working paper—with real LaTeX source always one tap away.">
+  <meta name="twitter:image" content="https://lattex.app/og.jpg">
+  <script>
+    try {
+      const a = localStorage.getItem('lattex-appearance');
+      if (a === 'light' || a === 'dark') document.documentElement.dataset.appearance = a;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="/" aria-label="Lattex home">
+        <img class="brand__icon" src="/icon-192.png" width="34" height="34" alt="">
+        <span class="brand__name">lattex</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#source">LaTeX Source</a>
+        <a href="#devices">Devices</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+      <div class="masthead__actions">
+        <a class="btn btn--primary btn--sm" href="https://apps.apple.com/app/lattex/id6835721201">App Store</a>
+        <button type="button" class="theme-toggle" data-appearance-toggle aria-label="Toggle light and dark appearance">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="10" cy="10" r="3.4"></circle>
+            <path d="M10 2.2v2M10 15.8v2M2.2 10h2M15.8 10h2M4.5 4.5l1.4 1.4M14.1 14.1l1.4 1.4M4.5 15.5l1.4-1.4M14.1 5.9l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path d="M15.6 12.3A6.4 6.4 0 0 1 7.7 4.4a6.4 6.4 0 1 0 7.9 7.9z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Native LaTeX for iPhone, iPhone Duo &amp; iPad</span>
+        <h1 class="hero__title">Working paper,<br>not a code editor.</h1>
+        <p class="hero__lead">
+          Write continuous prose, structured headings, visual mathematics, booktabs tables, figures, and interactive data plots on a quiet native page—with real LaTeX source always one tap away.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="https://apps.apple.com/app/lattex/id6835721201">
+            <svg width="16" height="19" viewBox="0 0 16 19" fill="currentColor" aria-hidden="true">
+              <path d="M13.17 9.98c-.02-1.97 1.61-2.92 1.68-2.96-.92-1.34-2.34-1.52-2.85-1.54-1.2-.12-2.36.71-2.97.71-.62 0-1.56-.69-2.57-.67-1.32.02-2.54.77-3.22 1.96-1.38 2.39-.35 5.93.98 7.87.66.95 1.44 2.02 2.46 1.98.99-.04 1.37-.64 2.57-.64 1.19 0 1.54.64 2.58.62 1.07-.02 1.74-.96 2.39-1.92.76-1.1 1.07-2.17 1.09-2.23-.02-.01-2.12-.81-2.14-3.18zM11.18 4.18c.54-.66.91-1.57.81-2.48-.78.03-1.74.52-2.3 1.18-.5.58-.94 1.51-.82 2.4.88.07 1.77-.44 2.31-1.1z"/>
+            </svg>
+            Download on the App Store
+          </a>
+          <a class="btn btn--ghost" href="#devices">Explore Screenshots</a>
+        </div>
+        <p class="hero__meta">Completely offline &middot; Local Files storage &middot; Zero accounts or tracking</p>
+
+        <figure class="hero__figure">
+          <div class="hero__frame">
+            <img src="/assets/hero-duo.jpg" width="2000" height="857" alt="Researcher holding an open 7.6-inch iPhone Duo displaying Lattex with Outline navigation, Euler-Lagrange equations, and a catenoid wireframe figure">
+          </div>
+          <figcaption class="hero__caption">Minimal Surfaces and Equilibrium open on iPhone Duo with live Outline navigation and native typography.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Visual Mathematics &amp; Scientific Objects</span>
+          <h2 class="section__title">Everything a paper needs, edited directly on the page.</h2>
+          <p class="section__lead">
+            Skip context-switching between syntax panels and preview panes. Lattex renders equations, tables, figures, and plots live as you write.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-card__num">01 &middot; Equations</span>
+            <h3>Edit math visually with real TeX underneath</h3>
+            <p>Tap into fractions, roots, integrals, superscripts, and subscripts directly inside typeset expressions—with native undo, Tab navigation, and floating Liquid Glass math controls.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__num">02 &middot; Booktabs Tables</span>
+            <h3>Tables that edit in real time</h3>
+            <p>Build clean, publication-style booktabs tables without wrestling ampersands and line breaks. Tap any cell to edit, and insert or remove rows and columns inline.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__num">03 &middot; Data Plots</span>
+            <h3>Interactive line &amp; scatter plots</h3>
+            <p>Plot measured data directly inside your manuscript. Switch between line and scatter styles, inspect individual coordinates with precision, and edit data values inline.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__num">04 &middot; Figures &amp; Structure</span>
+            <h3>Figures, abstracts, labels &amp; references</h3>
+            <p>Import figures from Files with live width resizing and numbered captions. Manage section numbering, cross-references, citations, bibliographies, and draft PDF preflight checks locally.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--espresso" id="source">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Source-Preserving LaTeX</span>
+          <h2 class="section__title">Clean LaTeX, always one tap away.</h2>
+          <p class="section__lead">
+            Every passage remains backed by real <code>.tex</code> source. Toggle syntax-highlighted LaTeX for a single equation or the entire manuscript—and unsupported custom macros or preambles are preserved verbatim without silent rewrites.
+          </p>
+        </div>
+
+        <div class="split">
+          <div class="photo-card">
+            <img src="/assets/search-plot.jpg" width="1600" height="1067" loading="lazy" alt="Inspecting an interactive damped harmonic oscillation data plot on an open iPhone Duo resting on a sunlit desk">
+          </div>
+
+          <div class="tex-card" aria-label="Example LaTeX source preserved by Lattex">
+            <div class="tex-card__bar">
+              <span>{} minimal-surfaces.tex</span>
+              <span>Verbatim source</span>
+            </div>
+            <pre class="tex-card__code"><code><span class="tok-cmd">\documentclass</span>[11pt,a4paper]{article}
+<span class="tok-cmd">\usepackage</span>{amsmath,graphicx,booktabs}
+<span class="tok-cmd">\title</span>{Minimal Surfaces and Equilibrium}
+
+<span class="tok-cmd">\section</span>{Variational Formulation}
+The radial profile <span class="tok-math">$r(z)$</span> satisfies <span class="tok-cmd">\emph</span>{minimal
+surface equilibrium} whenever total area is stationary:
+
+<span class="tok-math">\[ A = 2\pi \int_{-h}^{h} r(z)\sqrt{1 + r'(z)^2}\,dz \]</span>
+
+<span class="tok-cmd">\begin</span>{<span class="tok-env">figure</span>}[ht]
+  <span class="tok-cmd">\centering</span>
+  <span class="tok-cmd">\includegraphics</span>[width=0.80\linewidth]{catenoid.png}
+  <span class="tok-cmd">\caption</span>{Catenoid surface between coaxial boundaries.}
+<span class="tok-cmd">\end</span>{<span class="tok-env">figure</span>}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="devices">
+      <div class="wrap">
+        <div class="section__head section__head--center">
+          <span class="eyebrow">Crafted for Apple Hardware</span>
+          <h2 class="section__title">One manuscript, fluent across every screen.</h2>
+          <p class="section__lead">
+            Browse your library on iPhone Duo's 5.4″ cover display, unfold to a generous 7.6″ writing canvas, or open a reference PDF side by side on iPad with full hardware keyboard shortcuts.
+          </p>
+
+          <div class="tabs" role="tablist" aria-label="Device screenshots">
+            <button class="tab" type="button" role="tab" aria-selected="true" data-device="duo">iPhone Duo</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-device="ipad">iPad</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-device="iphone">iPhone</button>
+          </div>
+        </div>
+
+        <div class="gallery-panel" role="tabpanel" data-panel="duo">
+          <div class="slide-strip">
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Hero screenshot">
+              <img src="/assets/01-duo-hero.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Working paper, not a code editor">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Visual Mathematics screenshot">
+              <img src="/assets/02-duo-equations.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Edit equations right on the page">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Inline Booktabs Tables screenshot">
+              <img src="/assets/03-duo-tables.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Tables that edit in real time">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Interactive Data Plots screenshot">
+              <img src="/assets/04-duo-plots.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Inspect data without leaving your paper">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Duo Folded to Open continuity screenshot">
+              <img src="/assets/05-duo-continuity-source.jpg" width="960" height="1365" loading="lazy" alt="Lattex on iPhone Duo: Fold to browse, open for clean LaTeX">
+            </button>
+          </div>
+        </div>
+
+        <div class="gallery-panel" role="tabpanel" data-panel="ipad" hidden>
+          <div class="slide-strip">
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Outline and Paper screenshot">
+              <img src="/assets/01-ipad-hero.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Working paper with Outline sidebar">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Visual Mathematics screenshot">
+              <img src="/assets/02-ipad-equations.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Edit equations right on the page">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Inline Booktabs screenshot">
+              <img src="/assets/03-ipad-tables.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Tables that edit in real time">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Interactive Data Plots screenshot">
+              <img src="/assets/04-ipad-plots.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Inspect data without leaving your paper">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPad Source View screenshot">
+              <img src="/assets/05-ipad-source.jpg" width="960" height="1280" loading="lazy" alt="Lattex on iPad: Clean LaTeX always one tap away">
+            </button>
+          </div>
+        </div>
+
+        <div class="gallery-panel" role="tabpanel" data-panel="iphone" hidden>
+          <div class="slide-strip">
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Hero screenshot">
+              <img src="/assets/01-iphone-hero.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Working paper, not a code editor">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Equations screenshot">
+              <img src="/assets/02-iphone-equations.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Edit equations right on the page">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Data Plots screenshot">
+              <img src="/assets/03-iphone-plots.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Plot and inspect data live inline">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone LaTeX Source screenshot">
+              <img src="/assets/04-iphone-source.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Clean LaTeX always one tap away">
+            </button>
+            <button class="slide-tile" type="button" data-zoom aria-label="Enlarge iPhone Research Library screenshot">
+              <img src="/assets/05-iphone-library.jpg" width="720" height="1564" loading="lazy" alt="Lattex on iPhone: Your research library stored locally">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Private &amp; Offline by Design</span>
+          <h2 class="section__title">Your manuscripts stay yours.</h2>
+        </div>
+
+        <div class="pillars">
+          <div class="pillar">
+            <h3>100% Local &amp; Offline</h3>
+            <p>Write on flights, in lecture halls, or in the lab without an internet connection. Documents live on your device and stay accessible in the Apple Files app.</p>
+          </div>
+          <div class="pillar">
+            <h3>Open, Portable Exports</h3>
+            <p>Run an export preflight check before sharing <code>.lattex</code> manuscripts, clean <code>.tex</code> source, self-contained project folders with assets, or native A4 and US Letter draft PDFs.</p>
+          </div>
+          <div class="pillar">
+            <h3>Zero Accounts, Zero Tracking</h3>
+            <p>No sign-in walls, no telemetry, no analytics SDKs, and no cloud lock-in. Read our plain-English <a href="/privacy">Privacy Policy</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close">&times;</button>
+    <img class="lightbox__img" src="" alt="">
+  </dialog>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <nav class="footer__links" aria-label="Footer">
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+        <a href="mailto:contactus@section9labs.com">Contact</a>
+      </nav>
+      <p class="footer__legal">&copy; 2026 Section 9 Labs LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>

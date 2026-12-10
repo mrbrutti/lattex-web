@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &middot; Lattex</title>
+  <meta name="description" content="Get help with Lattex on iPhone, iPhone Duo, and iPad—including visual math editing, tables, plots, LaTeX source export, and local Files storage.">
+  <link rel="canonical" href="https://lattex.app/support">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script>
+    try {
+      const a = localStorage.getItem('lattex-appearance');
+      if (a === 'light' || a === 'dark') document.documentElement.dataset.appearance = a;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="/" aria-label="Lattex home">
+        <img class="brand__icon" src="/icon-192.png" width="34" height="34" alt="">
+        <span class="brand__name">lattex</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/support" aria-current="page">Support</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+      <div class="masthead__actions">
+        <a class="btn btn--primary btn--sm" href="https://apps.apple.com/app/lattex/id6835721201">App Store</a>
+        <button type="button" class="theme-toggle" data-appearance-toggle aria-label="Toggle light and dark appearance">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="10" cy="10" r="3.4"></circle>
+            <path d="M10 2.2v2M10 15.8v2M2.2 10h2M15.8 10h2M4.5 4.5l1.4 1.4M14.1 14.1l1.4 1.4M4.5 15.5l1.4-1.4M14.1 5.9l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path d="M15.6 12.3A6.4 6.4 0 0 1 7.7 4.4a6.4 6.4 0 1 0 7.9 7.9z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="doc">
+      <div class="wrap">
+        <header class="doc__header">
+          <span class="eyebrow">Support</span>
+          <h1>How can we help?</h1>
+          <p class="doc__meta">Direct support from Section 9 Labs LLC</p>
+        </header>
+
+        <div class="doc__body">
+          <h2>Contact Us</h2>
+          <p>
+            Run into an issue, found a LaTeX macro that should render better, or have a feature suggestion? Email <a href="mailto:contactus@section9labs.com">contactus@section9labs.com</a> and include:
+          </p>
+          <ul>
+            <li>Your device and OS version (for example, iPhone Duo or iPad Pro 13-inch, iOS 27)</li>
+            <li>The Lattex version you are running</li>
+            <li>What you were doing, what you expected, and what happened instead</li>
+            <li>If it involves a specific LaTeX snippet, pasting the raw source helps us reproduce it quickly</li>
+          </ul>
+
+          <h2>Quick Guide &amp; Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <h3>How do I switch between rendered working paper and raw LaTeX source?</h3>
+            <p>
+              Tap the <code>{}</code> button in the toolbar to switch the entire manuscript into syntax-highlighted LaTeX source. You can also tap the small <code>{}</code> button in the margin beside any individual block (equation, table, figure, or plot) to inspect or edit that block&rsquo;s raw TeX inline.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Does Lattex rewrite my custom LaTeX macros or preamble?</h3>
+            <p>
+              No. Lattex is source-preserving: custom preambles, packages, and unsupported LaTeX environments are kept verbatim in your document and preserved cleanly on export.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>How do I edit fractions, roots, and exponents visually?</h3>
+            <p>
+              Tap directly on any term inside a display equation to open visual math editing. Use the floating toolbar buttons (<code>&lt;</code> <code>&gt;</code>, fraction, root, power, subscript) or press <strong>Tab</strong> on a hardware keyboard to move between terms cleanly.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>How do I edit tables and interactive data plots?</h3>
+            <p>
+              Tap any cell inside a booktabs table to edit text inline, and tap <strong>Row / Column</strong> beneath the table to insert or remove rows and columns. Tap any data plot to switch between line and scatter styles, step through points with the live coordinate inspector, or tap <strong>Edit data</strong> to modify coordinates.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Where are my manuscripts stored, and what formats can I export?</h3>
+            <p>
+              Manuscripts are saved locally on your device inside Lattex&rsquo;s folder in the Apple Files app—no internet connection or account is required. From the document menu, you can run an export preflight check and export <code>.lattex</code> files, clean <code>.tex</code> source, self-contained project folders (including imported figure assets), or native A4 and US Letter draft PDFs.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>How does Lattex adapt to iPhone Duo and iPad?</h3>
+            <p>
+              On iPhone Duo, you can browse your library on the 5.4″ cover display, unfold to the 7.6″ inner canvas for full visual editing and Outline navigation, or fold into Book and Tabletop poses. On iPad, Lattex supports multi-window workspaces, side-by-side reference PDF viewing, and full hardware keyboard menu bar commands.
+            </p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <nav class="footer__links" aria-label="Footer">
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+        <a href="mailto:contactus@section9labs.com">Contact</a>
+      </nav>
+      <p class="footer__legal">&copy; 2026 Section 9 Labs LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
